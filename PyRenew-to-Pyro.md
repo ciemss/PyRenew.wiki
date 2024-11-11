@@ -24,4 +24,9 @@ Most compartmental epidemic models can be represented using the renewal equation
 
 We want to also create a renewal model and its equivalent compartmental model and demonstrate each can be compiled into a probabilistic program from the same Petri net representation and will generate equivalent dynamics when simulated.
 
+## Tasks
+
+1. Port the Bhatt model from Epidemia to PyRenew
+2. Generate a Petri net that compiles to a renewal equation and its equivalent SEIR model.
+3. Port PyRenew from Numpyro to Pyro
 
