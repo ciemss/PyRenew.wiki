@@ -2,6 +2,9 @@ This wiki page is about strategies for porting PyRenew from jax/numpyro to PyTor
 
 The motivation for this is to demonstrate the added value that ChiRho can provide for renewal models.
 
+
+## Causality and renewal models
+
 An example of how interventions and counterfactuals are currently implemented with renewal models is given here:
 
 > Bhatt, S., Ferguson, N., Flaxman, S., Gandy, A., Mishra, S., & Scott, J. A. (2023). Semi-Mechanistic Bayesian modeling of COVID-19 with Renewal Processes. Journal of the Royal Statistical Society Series A: Statistics in Society. https://doi.org/10.1093/jrsssa/qnad030
@@ -16,6 +19,8 @@ In this paper, section 8 **Confounding and causality: estimating the effect of i
 The renewal models were implemented in a software package built on Stan called [Epidemia](https://imperialcollegelondon.github.io/epidemia/).
 
 We would like to port that model to PyRenew, and then implement the causal analyses using ChiRho.
+
+## Equivalence of SEIR models and renewal models
 
 The other key paper is the one that shows an equivalence between erlang-distributed SEIR compartmental models and Renewal models:
 
